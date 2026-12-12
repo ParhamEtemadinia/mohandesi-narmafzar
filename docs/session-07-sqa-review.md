@@ -1,6 +1,12 @@
 <div dir="rtl" align="right">
 
-# جلسه ۷ — SQA و Review Checklist
+# 📘 جلسه ۷ — SQA و Review Checklist
+<p align="center"><img src="https://img.shields.io/badge/Session-07-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
+
+[⬅️ صفحه اصلی مخزن](../README.md) · [جلسه قبل](../README.md) · [دفترچه جلسات](../README.md#-دفترچه-جلسات)
+
+---
+
 
 ## هدف
 بازبینی مستندات و طراحی از نظر کامل‌بودن، سازگاری، آزمون‌پذیری، امنیت، ممیزی و ملاحظات ایمنی. این چک‌لیست گواهی انطباق یا ایمنی عملیاتی نیست.
@@ -60,5 +66,10 @@
 
 ## نتیجه
 چک‌لیست حاضر نسخه اولیه بازبینی مستندات است. معیارهای عملکرد، استانداردهای الزام‌آور، سیاست نگهداری و شرایط بهره‌برداری باید با مدرس و متخصصان مرتبط تأیید شوند.
+
+
+---
+
+[⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
 </div>
