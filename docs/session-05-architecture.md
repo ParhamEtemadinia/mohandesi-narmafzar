@@ -1,6 +1,12 @@
 <div dir="rtl" align="right">
 
-# جلسه ۵ — معماری لایه‌ای و Interfaceها
+# 📘 جلسه ۵ — معماری لایه‌ای و Interfaceها
+<p align="center"><img src="https://img.shields.io/badge/Session-05-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
+
+[⬅️ صفحه اصلی مخزن](../README.md) · [جلسه قبل](../README.md) · [دفترچه جلسات](../README.md#-دفترچه-جلسات)
+
+---
+
 
 ## معماری پیشنهادی
 ```mermaid
@@ -41,5 +47,10 @@ flowchart TB
 - همه عملیات حساس احراز هویت و مجوز داشته باشند.
 - داده نامعتبر یا قطع ارتباط آشکار باشد.
 - معماری لایه‌ای آزمون‌پذیری و نگهداشت را بهبود می‌دهد اما سربار و پیچیدگی بیشتری دارد؛ مرزبندی باید متناسب با مقیاس پروژه بماند.
+
+
+---
+
+[⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
 </div>
