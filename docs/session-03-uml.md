@@ -1,6 +1,12 @@
 <div dir="rtl" align="right">
 
-# جلسه ۳ — UML
+# 📘 جلسه ۳ — UML
+<p align="center"><img src="https://img.shields.io/badge/Session-03-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
+
+[⬅️ صفحه اصلی مخزن](../README.md) · [جلسه قبل](../README.md) · [دفترچه جلسات](../README.md#-دفترچه-جلسات)
+
+---
+
 
 ## Use Case Diagram (PlantUML)
 ```plantuml
@@ -74,5 +80,10 @@ stop
 - پس‌شرط: نتیجه پیگیری همراه هویت و زمان ثبت می‌شود.
 
 کد نمودارها قابل ویرایش است و در صورت پشتیبانی رندرر، به نمودار تبدیل می‌شود.
+
+
+---
+
+[⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
 </div>
