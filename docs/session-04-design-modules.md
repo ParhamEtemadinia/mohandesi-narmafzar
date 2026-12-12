@@ -1,6 +1,12 @@
 <div dir="rtl" align="right">
 
-# جلسه ۴ — طراحی ماژولار، Cohesion و Coupling
+# 📘 جلسه ۴ — طراحی ماژولار، Cohesion و Coupling
+<p align="center"><img src="https://img.shields.io/badge/Session-04-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
+
+[⬅️ صفحه اصلی مخزن](../README.md) · [جلسه قبل](../README.md) · [دفترچه جلسات](../README.md#-دفترچه-جلسات)
+
+---
+
 
 ## تجزیه به ماژول
 | ماژول | مسئولیت | ورودی / خروجی |
@@ -39,5 +45,10 @@ Coupling وابستگی بین ماژول‌هاست؛ هدف وابستگی ک�
 - Interfaceها ورودی، خروجی و خطاهای خود را تعریف کنند.
 - این تقسیم‌بندی کیفی اولیه است و در طراحی تفصیلی باید با نمودار وابستگی و سناریوهای تغییر بازبینی شود.
 - تعامل اجرایی با تجهیزات اطفای واقعی خارج از طراحی عملیاتی این پروژه است.
+
+
+---
+
+[⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
 </div>
