@@ -1,6 +1,12 @@
 <div dir="rtl" align="right">
 
-# جلسه ۱ — Agile، Scrum و Product Backlog
+# 📘 جلسه ۱ — Agile، Scrum و Product Backlog
+<p align="center"><img src="https://img.shields.io/badge/Session-01-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
+
+[⬅️ صفحه اصلی مخزن](../README.md) · [بازگشت به مخزن](../README.md) · [دفترچه جلسات](../README.md#-دفترچه-جلسات)
+
+---
+
 
 ## پنج User Story
 1. به‌عنوان مسئول ایمنی، می‌خواهم وضعیت حسگرها و مناطق را ببینم تا دید کلی از سامانه داشته باشم.
@@ -30,5 +36,10 @@
 - تغییرات بازبینی و در Git ثبت شده باشند.
 
 برآورد Story Point و تعیین Sprint به توافق تیم وابسته است. پروژه حاضر تحلیل دانشگاهی است؛ عملکرد اطفای واقعی طراحی یا پیاده‌سازی نمی‌شود.
+
+
+---
+
+[⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
 </div>
