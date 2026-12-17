@@ -2,7 +2,7 @@
 
 <h1 align="center">🔥 سیستم کشف و اطفای حریق هوشمند</h1>
 <p align="center"><strong>Smart Fire Detection & Suppression System</strong></p>
-<p align="center">مخزن تحلیل، نیازمندی‌ها و طراحی مفهومی یک سامانه پایش رخدادهای حریق</p>
+<p align="center">درس مهندسی نرم‌افزار · مخزن تحلیل، نیازمندی‌ها و طراحی مفهومی یک سامانه پایش رخدادهای حریق</p>
 <p align="center">
 <img src="https://img.shields.io/badge/Project-Academic%20Software%20Engineering-6C5CE7?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Docs-Persian-00897B?style=for-the-badge"/>
