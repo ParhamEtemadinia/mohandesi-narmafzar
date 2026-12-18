@@ -14,13 +14,17 @@
 
 ## 👨‍🎓 اطلاعات درس
 
-| مشخصات | اطلاعات |
-|---|---|
-| **عنوان فارسی درس** | مهندسی نرم‌افزار |
-| **عنوان انگلیسی درس** | Software Engineering |
-| **موضوع پروژه** | سیستم کشف و اطفای حریق هوشمند |
-| **استاد** | رسول‌زاده |
-| **دانشجو** | پرهام اعتمادی‌نیا |
+<div align="center">
+<table dir="rtl" align="center">
+<thead><tr><th dir="rtl" align="right">مشخصات</th><th dir="rtl" align="right">اطلاعات</th></tr></thead>
+<tbody>
+<tr><td dir="rtl" align="right">**عنوان فارسی درس**</td><td dir="rtl" align="right">مهندسی نرم‌افزار</td></tr>
+<tr><td dir="rtl" align="right">**عنوان انگلیسی درس**</td><td dir="ltr" align="left">Software Engineering</td></tr>
+<tr><td dir="rtl" align="right">**موضوع پروژه**</td><td dir="rtl" align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
+<tr><td dir="rtl" align="right">**استاد**</td><td dir="rtl" align="right">رسول‌زاده</td></tr>
+<tr><td dir="rtl" align="right">**دانشجو**</td><td dir="rtl" align="right">پرهام اعتمادی‌نیا</td></tr>
+</tbody></table>
+</div>
 
 ## 🧭 درباره پروژه
 این مخزن مستندات تحلیلی و طراحی دانشگاهی برای سامانه‌ای جهت پایش داده‌های حسگرها، ثبت و ارزیابی رخدادها، اطلاع‌رسانی، مدیریت وضعیت تجهیزات و گزارش‌گیری قابل‌ردیابی را گردآوری می‌کند.
@@ -36,39 +40,47 @@
 
 ## 🧩 حوزه‌های سامانه
 
-| حوزه | مسئولیت مفهومی |
-|---|---|
-| دریافت رخداد | اعتبارسنجی پیام‌های منابع ثبت‌شده |
-| ارزیابی وضعیت | تحلیل با قواعد مستند و قابل بازبینی |
-| مدیریت هشدار | ایجاد، نمایش و پیگیری هشدار |
-| مدیریت تجهیزات | نگهداری اطلاعات و وضعیت گزارش‌شده |
-| پنل و گزارش | نمایش وضعیت، تاریخچه و گزارش‌های فیلترپذیر |
-| امنیت و ممیزی | کنترل دسترسی و ثبت اقدامات مهم |
+<div align="center">
+<table dir="rtl" align="center">
+<thead><tr><th dir="rtl" align="right">حوزه</th><th dir="rtl" align="right">مسئولیت مفهومی</th></tr></thead>
+<tbody>
+<tr><td dir="rtl" align="right">دریافت رخداد</td><td dir="rtl" align="right">اعتبارسنجی پیام‌های منابع ثبت‌شده</td></tr>
+<tr><td dir="rtl" align="right">ارزیابی وضعیت</td><td dir="rtl" align="right">تحلیل با قواعد مستند و قابل بازبینی</td></tr>
+<tr><td dir="rtl" align="right">مدیریت هشدار</td><td dir="rtl" align="right">ایجاد، نمایش و پیگیری هشدار</td></tr>
+<tr><td dir="rtl" align="right">مدیریت تجهیزات</td><td dir="rtl" align="right">نگهداری اطلاعات و وضعیت گزارش‌شده</td></tr>
+<tr><td dir="rtl" align="right">پنل و گزارش</td><td dir="rtl" align="right">نمایش وضعیت، تاریخچه و گزارش‌های فیلترپذیر</td></tr>
+<tr><td dir="rtl" align="right">امنیت و ممیزی</td><td dir="rtl" align="right">کنترل دسترسی و ثبت اقدامات مهم</td></tr>
+</tbody></table>
+</div>
 
 ## 📚 دفترچه جلسات
 
-| جلسه | موضوع | مستند |
-|:---:|---|---|
-| 01 | Agile، Scrum و Product Backlog | [📘 مستند جلسه ۱](docs/session-01-agile-backlog.md) |
-| 02 | ذینفعان و نیازمندی‌ها | [📘 مستند جلسه ۲](docs/session-02-requirements.md) |
-| 03 | UML — Use Case و Activity | [📘 مستند جلسه ۳](docs/session-03-uml.md) |
-| 04 | طراحی ماژولار، Cohesion و Coupling | [📘 مستند جلسه ۴](docs/session-04-design-modules.md) |
-| 05 | معماری لایه‌ای و Interfaceها | [📘 مستند جلسه ۵](docs/session-05-architecture.md) |
-| 06 | میان‌ترم؛ مرور جلسات ۱ تا ۵ | [📘 راهنمای مرور](docs/session-06-midterm.md) |
-| 07 | SQA و Review Checklist | [📘 مستند جلسه ۷](docs/session-07-sqa-review.md) |
+<div align="center">
+<table dir="rtl" align="center">
+<thead><tr><th dir="rtl" align="right">جلسه</th><th dir="rtl" align="right">موضوع</th><th dir="rtl" align="right">مستند</th></tr></thead>
+<tbody>
+<tr><td align="center">01</td><td dir="rtl" align="right">Agile، Scrum و Product Backlog</td><td dir="rtl" align="right">[📘 مستند جلسه ۱](docs/session-01-agile-backlog.md)</td></tr>
+<tr><td align="center">02</td><td dir="rtl" align="right">ذینفعان و نیازمندی‌ها</td><td dir="rtl" align="right">[📘 مستند جلسه ۲](docs/session-02-requirements.md)</td></tr>
+<tr><td align="center">03</td><td dir="rtl" align="right">UML — Use Case و Activity</td><td dir="rtl" align="right">[📘 مستند جلسه ۳](docs/session-03-uml.md)</td></tr>
+<tr><td align="center">04</td><td dir="rtl" align="right">طراحی ماژولار، Cohesion و Coupling</td><td dir="rtl" align="right">[📘 مستند جلسه ۴](docs/session-04-design-modules.md)</td></tr>
+<tr><td align="center">05</td><td dir="rtl" align="right">معماری لایه‌ای و Interfaceها</td><td dir="rtl" align="right">[📘 مستند جلسه ۵](docs/session-05-architecture.md)</td></tr>
+<tr><td align="center">06</td><td dir="rtl" align="right">میان‌ترم؛ مرور جلسات ۱ تا ۵</td><td dir="rtl" align="right">[📘 راهنمای مرور](docs/session-06-midterm.md)</td></tr>
+<tr><td align="center">07</td><td dir="rtl" align="right">SQA و Review Checklist</td><td dir="rtl" align="right">[📘 مستند جلسه ۷](docs/session-07-sqa-review.md)</td></tr>
+</tbody></table>
+</div>
 
 ## 🗂️ ساختار مخزن
 ```text
-mohandesi-narmafzar/
-├── README.md
-└── docs/
-    ├── session-01-agile-backlog.md
-    ├── session-02-requirements.md
-    ├── session-03-uml.md
-    ├── session-04-design-modules.md
-    ├── session-05-architecture.md
-    ├── session-06-midterm.md
-    └── session-07-sqa-review.md
+<div dir="ltr" align="left">mohandesi-narmafzar/</div>
+<div dir="ltr" align="left">├── README.md</div>
+<div dir="ltr" align="left">└── docs/</div>
+<div dir="ltr" align="left">    ├── session-01-agile-backlog.md</div>
+<div dir="ltr" align="left">    ├── session-02-requirements.md</div>
+<div dir="ltr" align="left">    ├── session-03-uml.md</div>
+<div dir="ltr" align="left">    ├── session-04-design-modules.md</div>
+<div dir="ltr" align="left">    ├── session-05-architecture.md</div>
+<div dir="ltr" align="left">    ├── session-06-midterm.md</div>
+<div dir="ltr" align="left">    └── session-07-sqa-review.md</div>
 ```
 
 ## 🛡️ ایمنی و مسئولیت
