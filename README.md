@@ -18,11 +18,11 @@
 <table dir="rtl" align="center">
 <thead><tr><th dir="rtl" align="right">مشخصات</th><th dir="rtl" align="right">اطلاعات</th></tr></thead>
 <tbody>
-<tr><td dir="rtl" align="right">**عنوان فارسی درس**</td><td dir="rtl" align="right">مهندسی نرم‌افزار</td></tr>
-<tr><td dir="rtl" align="right">**عنوان انگلیسی درس**</td><td dir="ltr" align="left">Software Engineering</td></tr>
-<tr><td dir="rtl" align="right">**موضوع پروژه**</td><td dir="rtl" align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
-<tr><td dir="rtl" align="right">**استاد**</td><td dir="rtl" align="right">رسول‌زاده</td></tr>
-<tr><td dir="rtl" align="right">**دانشجو**</td><td dir="rtl" align="right">پرهام اعتمادی‌نیا</td></tr>
+<tr><td dir="rtl" align="right"><strong>عنوان فارسی درس</strong></td><td dir="rtl" align="right">مهندسی نرم‌افزار</td></tr>
+<tr><td dir="rtl" align="right"><strong>عنوان انگلیسی درس</strong></td><td dir="ltr" align="left">Software Engineering</td></tr>
+<tr><td dir="rtl" align="right"><strong>موضوع پروژه</strong></td><td dir="rtl" align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
+<tr><td dir="rtl" align="right"><strong>استاد</strong></td><td dir="rtl" align="right">رسول‌زاده</td></tr>
+<tr><td dir="rtl" align="right"><strong>دانشجو</strong></td><td dir="rtl" align="right">پرهام اعتمادی‌نیا</td></tr>
 </tbody></table>
 </div>
 
@@ -59,13 +59,13 @@
 <table dir="rtl" align="center">
 <thead><tr><th dir="rtl" align="right">جلسه</th><th dir="rtl" align="right">موضوع</th><th dir="rtl" align="right">مستند</th></tr></thead>
 <tbody>
-<tr><td align="center">01</td><td dir="rtl" align="right">Agile، Scrum و Product Backlog</td><td dir="rtl" align="right">[📘 مستند جلسه ۱](docs/session-01-agile-backlog.md)</td></tr>
-<tr><td align="center">02</td><td dir="rtl" align="right">ذینفعان و نیازمندی‌ها</td><td dir="rtl" align="right">[📘 مستند جلسه ۲](docs/session-02-requirements.md)</td></tr>
-<tr><td align="center">03</td><td dir="rtl" align="right">UML — Use Case و Activity</td><td dir="rtl" align="right">[📘 مستند جلسه ۳](docs/session-03-uml.md)</td></tr>
-<tr><td align="center">04</td><td dir="rtl" align="right">طراحی ماژولار، Cohesion و Coupling</td><td dir="rtl" align="right">[📘 مستند جلسه ۴](docs/session-04-design-modules.md)</td></tr>
-<tr><td align="center">05</td><td dir="rtl" align="right">معماری لایه‌ای و Interfaceها</td><td dir="rtl" align="right">[📘 مستند جلسه ۵](docs/session-05-architecture.md)</td></tr>
-<tr><td align="center">06</td><td dir="rtl" align="right">میان‌ترم؛ مرور جلسات ۱ تا ۵</td><td dir="rtl" align="right">[📘 راهنمای مرور](docs/session-06-midterm.md)</td></tr>
-<tr><td align="center">07</td><td dir="rtl" align="right">SQA و Review Checklist</td><td dir="rtl" align="right">[📘 مستند جلسه ۷](docs/session-07-sqa-review.md)</td></tr>
+<tr><td align="center">01</td><td dir="rtl" align="right">Agile، Scrum و Product Backlog</td><td dir="rtl" align="right"><a href="docs/session-01-agile-backlog.md">📘 مستند جلسه ۱</a></td></tr>
+<tr><td align="center">02</td><td dir="rtl" align="right">ذینفعان و نیازمندی‌ها</td><td dir="rtl" align="right"><a href="docs/session-02-requirements.md">📘 مستند جلسه ۲</a></td></tr>
+<tr><td align="center">03</td><td dir="rtl" align="right">UML — Use Case و Activity</td><td dir="rtl" align="right"><a href="docs/session-03-uml.md">📘 مستند جلسه ۳</a></td></tr>
+<tr><td align="center">04</td><td dir="rtl" align="right">طراحی ماژولار، Cohesion و Coupling</td><td dir="rtl" align="right"><a href="docs/session-04-design-modules.md">📘 مستند جلسه ۴</a></td></tr>
+<tr><td align="center">05</td><td dir="rtl" align="right">معماری لایه‌ای و Interfaceها</td><td dir="rtl" align="right"><a href="docs/session-05-architecture.md">📘 مستند جلسه ۵</a></td></tr>
+<tr><td align="center">06</td><td dir="rtl" align="right">میان‌ترم؛ مرور جلسات ۱ تا ۵</td><td dir="rtl" align="right"><a href="docs/session-06-midterm.md">📘 راهنمای مرور</a></td></tr>
+<tr><td align="center">07</td><td dir="rtl" align="right">SQA و Review Checklist</td><td dir="rtl" align="right"><a href="docs/session-07-sqa-review.md">📘 مستند جلسه ۷</a></td></tr>
 </tbody></table>
 </div>
 
