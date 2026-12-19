@@ -1,7 +1,7 @@
 <div dir="rtl" align="right">
 
 # 📝 جلسه ۶ | میان‌ترم و مرور مباحث
-<p align="center"><img src="https://img.shields.io/badge/Session-06-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Type-Midterm%20Review-00897B?style=flat-square"/></p>
+<p align="right"><img src="https://img.shields.io/badge/Session-06-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Type-Midterm%20Review-00897B?style=flat-square"/></p>
 
 > **اطلاعات ثبت‌شده:** میان‌ترم، مباحث جلسات ۱ تا ۵ را پوشش می‌دهد. جزئیات قالب آزمون، زمان، نمره‌دهی و نمونه سؤال در مستندات موجود اعلام نشده است.
 
