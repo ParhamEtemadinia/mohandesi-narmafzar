@@ -1,5 +1,3 @@
-<div dir="rtl" align="right">
-
 # 📝 جلسه ۶ | میان‌ترم و مرور مباحث
 <p align="right"><img src="https://img.shields.io/badge/Session-06-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Type-Midterm%20Review-00897B?style=flat-square"/></p>
 
@@ -12,7 +10,7 @@
 ## 📚 محدوده مرور
 
 | جلسه | موضوع |
-|:---:|---|
+|---:|---|
 | ۱ | Agile، Scrum، User Story و Product Backlog |
 | ۲ | ذینفعان و نیازمندی‌های Functional / Non-Functional |
 | ۳ | UML، Use Case و Activity Diagram |
@@ -38,4 +36,3 @@
 ## ℹ️ یادداشت
 این صفحه راهنمای مرور بر اساس محدوده ثبت‌شده است؛ قالب آزمون، نمونه سؤال یا معیار نمره‌دهی را حدس نمی‌زند. اطلاعات تکمیلی مدرس می‌تواند به این سند افزوده شود.
 
-</div>
