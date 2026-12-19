@@ -1,5 +1,3 @@
-<div dir="rtl" align="right">
-
 # 📘 جلسه ۱ — Agile، Scrum و Product Backlog
 <p align="right"><img src="https://img.shields.io/badge/Session-01-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
 
@@ -42,4 +40,3 @@
 
 [⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
-</div>
