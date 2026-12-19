@@ -1,5 +1,3 @@
-<div dir="rtl" align="right">
-
 # 📘 جلسه ۳ — UML
 <p align="right"><img src="https://img.shields.io/badge/Session-03-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
 
@@ -86,4 +84,3 @@ stop
 
 [⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
-</div>
