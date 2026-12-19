@@ -1,13 +1,22 @@
+<div dir="rtl" align="right">
+
+<div align="center">
+
 # 🔥 سیستم کشف و اطفای حریق هوشمند
 
-<p dir="rtl" align="right"><strong>Smart Fire Detection &amp; Suppression System</strong></p>
-<p dir="rtl" align="right">درس مهندسی نرم‌افزار · مخزن تحلیل، نیازمندی‌ها و طراحی مفهومی یک سامانه پایش رخدادهای حریق</p>
-<p dir="right">
+<p dir="ltr"><strong>Smart Fire Detection &amp; Suppression System</strong></p>
+
+<p>درس مهندسی نرم‌افزار · مخزن تحلیل، نیازمندی‌ها و طراحی مفهومی یک سامانه پایش رخدادهای حریق</p>
+
+<p>
   <img src="https://img.shields.io/badge/Project-Academic%20Software%20Engineering-6C5CE7?style=for-the-badge" alt="Academic Software Engineering"/>
   <img src="https://img.shields.io/badge/Docs-Persian-00897B?style=for-the-badge" alt="Persian documentation"/>
   <img src="https://img.shields.io/badge/Focus-UML%20%7C%20Architecture%20%7C%20Quality-1565C0?style=for-the-badge" alt="UML, architecture and quality"/>
 </p>
-<p dir="rtl" align="right">👨‍💻 <strong>پرهام اعتمادی‌نیا</strong></p>
+
+**👨‍💻 پرهام اعتمادی‌نیا**
+
+</div>
 
 ---
 
@@ -15,11 +24,14 @@
 
 <table dir="rtl">
   <thead>
-    <tr><th align="right">مشخصات</th><th align="right">اطلاعات</th></tr>
+    <tr>
+      <th align="right">مشخصات</th>
+      <th align="right">اطلاعات</th>
+    </tr>
   </thead>
   <tbody>
     <tr><td align="right"><strong>عنوان فارسی درس</strong></td><td align="right">مهندسی نرم‌افزار</td></tr>
-    <tr><td align="right"><strong>عنوان انگلیسی درس</strong></td><td align="right">Software Engineering</td></tr>
+    <tr><td align="right"><strong>عنوان انگلیسی درس</strong></td><td align="left" dir="ltr">Software Engineering</td></tr>
     <tr><td align="right"><strong>موضوع پروژه</strong></td><td align="right">سیستم کشف و اطفای حریق هوشمند</td></tr>
     <tr><td align="right"><strong>استاد</strong></td><td align="right">رسول‌زاده</td></tr>
     <tr><td align="right"><strong>دانشجو</strong></td><td align="right">پرهام اعتمادی‌نیا</td></tr>
@@ -44,7 +56,10 @@
 
 <table dir="rtl">
   <thead>
-    <tr><th align="right">حوزه</th><th align="right">مسئولیت مفهومی</th></tr>
+    <tr>
+      <th align="right">حوزه</th>
+      <th align="right">مسئولیت مفهومی</th>
+    </tr>
   </thead>
   <tbody>
     <tr><td align="right">دریافت رخداد</td><td align="right">اعتبارسنجی پیام‌های منابع ثبت‌شده</td></tr>
@@ -60,7 +75,11 @@
 
 <table dir="rtl">
   <thead>
-    <tr><th align="right">جلسه</th><th align="right">موضوع</th><th align="right">مستند</th></tr>
+    <tr>
+      <th align="right">جلسه</th>
+      <th align="right">موضوع</th>
+      <th align="right">مستند</th>
+    </tr>
   </thead>
   <tbody>
     <tr><td align="right">۰۱</td><td align="right">Agile، Scrum و Product Backlog</td><td align="right"><a href="docs/session-01-agile-backlog.md">📘 مستند جلسه ۱</a></td></tr>
@@ -101,4 +120,6 @@ mohandesi-narmafzar/
 
 ---
 
-<p dir="rtl" align="right"><sub>یادگیری و مستندسازی مهندسی نرم‌افزار با تمرکز بر طراحی روشن، کیفیت و مسئولیت‌پذیری</sub></p>
+<p align="right"><sub>یادگیری و مستندسازی مهندسی نرم‌افزار با تمرکز بر طراحی روشن، کیفیت و مسئولیت‌پذیری</sub></p>
+
+</div>
