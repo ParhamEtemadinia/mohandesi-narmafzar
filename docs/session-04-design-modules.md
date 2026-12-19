@@ -1,5 +1,3 @@
-<div dir="rtl" align="right">
-
 # 📘 جلسه ۴ — طراحی ماژولار، Cohesion و Coupling
 <p align="right"><img src="https://img.shields.io/badge/Session-04-6C5CE7?style=flat-square"/> <img src="https://img.shields.io/badge/Engineering%20Notes-Structured-00897B?style=flat-square"/></p>
 
@@ -51,4 +49,3 @@ Coupling وابستگی بین ماژول‌هاست؛ هدف وابستگی ک�
 
 [⬅️ بازگشت به صفحه اصلی مخزن](../README.md)
 
-</div>
